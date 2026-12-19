@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>BloodBankMS</RootNamespace>
+    <AssemblyName>BloodBankMS</AssemblyName>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ApplicationDefaultFont>Segoe UI, 10pt</ApplicationDefaultFont>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\app.ico" LogicalName="BloodBankMS.app.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="LoginForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="RegisterForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="MainForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="DashboardPanel.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="DonorsPanel.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="ReceiversPanel.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="DonationsPanel.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="InventoryPanel.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="RequestsPanel.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="ReportsPanel.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="SettingsPanel.cs"><SubType>UserControl</SubType></Compile>
+  </ItemGroup>
+
+</Project>
